@@ -1,8 +1,8 @@
 {
-  "latestVersion": "2.0.1",
-  "versionCode": 201,
+  "latestVersion": "2.0.2",
+  "versionCode": 202,
   "apkUrl": "https://luuzoe.github.io/kzz-football/KZZFootball.apk",
-  "apkSize": 28403237,
-  "apkSha256": "aad23824dbceff4cab79f1be6d8676373fc01fc89c43da17ecd9a06414681d51",
-  "notes": "V2: full 11v11 match (4-3-3 vs 4-2-3-1, 22 players, ZAW #7 captain 92) + 5v5 Quick, fouls/free kicks/penalties/offside, crosses+headers, half-time swap ends, stats/MOTM, XP/coins, day/evening/night, instanced crowd stadium, big screen."
+  "apkSize": 28132605,
+  "apkSha256": "dc41d71378199effcdffd7689540c155b53d5077db0da9be1938706c2b60814b",
+  "notes": "11v11 full match + 5v5 quick, fouls/free kicks/penalties/offside, crosses and headers, half-time swap, stats and man of the match, XP/coins progression, day/evening/night, instanced crowd stadium. 2.0.2: all menu/squad/formation text layout fixed, no overlaps."
 }
