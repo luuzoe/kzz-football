@@ -1,8 +1,8 @@
 {
-  "latestVersion": "2.0.2",
-  "versionCode": 202,
+  "latestVersion": "3.0.1",
+  "versionCode": 301,
   "apkUrl": "https://luuzoe.github.io/kzz-football/KZZFootball.apk",
-  "apkSize": 28132605,
-  "apkSha256": "dc41d71378199effcdffd7689540c155b53d5077db0da9be1938706c2b60814b",
-  "notes": "11v11 full match + 5v5 quick, fouls/free kicks/penalties/offside, crosses and headers, half-time swap, stats and man of the match, XP/coins progression, day/evening/night, instanced crowd stadium. 2.0.2: all menu/squad/formation text layout fixed, no overlaps."
+  "apkSize": 28721171,
+  "apkSha256": "8650b28a060898b27a30d3f53fc0f95fca2128cf73bef39de5f24ffcc27cf5c8",
+  "notes": "Version 3 overhaul: colour grading + bloom, detailed grass, soft shadows, premium glass UI with League and Training modes, tactics and substitutions in pause, gameplay retune (movement, passing, shooting, tackling, AI jockeying), graphics quality Low/Medium/High. English UI."
 }
