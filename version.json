@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.2",
-  "versionCode": 102,
+  "latestVersion": "1.0.3",
+  "versionCode": 103,
   "apkUrl": "https://luuzoe.github.io/kzz-football/KZZFootball.apk",
-  "apkSize": 16671679,
-  "apkSha256": "7c05770ede45b28fa680fb9deb2ab22135f72a5170af395c6a1f215051da9fda",
-  "notes": "v1.0.2: closer broadcast camera, evening stadium, VS intro, goal replay, radar, skill move, stamina"
+  "apkSize": 32303387,
+  "apkSha256": "4cdfa187fd1ce8f573b9700cc140abe1b811c3c793d57610987753abdaa12196",
+  "notes": "Real footballer models, fictional squads with ZAW #7 captain 92, player cards, correct 22cm ball, lineup intro, scorer names."
 }
